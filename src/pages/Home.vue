@@ -3,25 +3,24 @@
     <Inset format>
       <h2>About</h2>
       <p>
-        I'm a software developer from Sweden 🇸🇪, currently working at
+        Software engineer from Sweden 🇸🇪. Currently at
         <TextLink
           favicon="/assets/favicons/fortnox.png"
           href="https://www.fortnox.se/"
           title="Fortnox"
-        />, where we help businesses succeed by providing them with the best
-        possible tools. Previously, I worked on tools for boards and executives
-        at
+        />, previously at
         <TextLink
           favicon="/assets/favicons/boardeaser.png"
           href="https://www.boardeaser.com/"
           title="Boardeaser"
         />
-        and healthcare systems at
+        and
         <TextLink
           favicon="/assets/favicons/tieto.svg"
           href="https://www.tieto.com/en/"
           title="Tieto"
-        />.
+        />. I care about how things look, how they work, and how easy they are
+        to use.
       </p>
 
       <h2>Side Projects</h2>

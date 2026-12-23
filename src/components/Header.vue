@@ -5,7 +5,7 @@
         <a class="add-focus-text" href="/" aria-label="Home">Emil Carlsson</a>
       </h1>
 
-      <h2 class="text-base-soft">Software Developer</h2>
+      <h2 class="text-base-soft">Software Engineer</h2>
     </header>
   </div>
 </template>

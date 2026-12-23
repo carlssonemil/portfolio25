@@ -26,7 +26,7 @@ const TITLE_COLOR = '#f5f5f5'
 const SUBTITLE_COLOR = '#a1a1a1'
 
 const TITLE = 'Emil Carlsson'
-const SUBTITLE = 'Software Developer'
+const SUBTITLE = 'Software Engineer'
 
 const TITLE_SIZE = 50
 const SUBTITLE_SIZE = 28
