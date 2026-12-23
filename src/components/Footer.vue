@@ -10,7 +10,6 @@
           class="px-3 py-1.5"
           href="https://github.com/carlssonemil"
           title="GitHub"
-          no-external-favicon
         />
 
         <EmailLink class="px-3 py-1.5" />
