@@ -14,6 +14,11 @@ import ProjectCard from '@/components/ProjectCard.vue'
 
 const projects = [
   {
+    title: 'Stark',
+    description: 'Workout tracker for logging sets and beating your bests.',
+    url: 'https://stark.emca.app/',
+  },
+  {
     title: 'Benchwarm',
     description: 'Weighted spin-the-wheel lineup picker for game teams.',
     url: 'https://benchwarm.emca.app/',
@@ -43,11 +48,6 @@ const projects = [
     title: 'Blabber',
     description: 'Anonymous real-time chat app.',
     url: 'https://blabber.vercel.app/',
-  },
-  {
-    title: 'Quotes New Tab',
-    description: 'A new tab extension that shows inspirational quotes.',
-    url: 'https://quotesnewtab.com/',
   },
   {
     title: 'Quotes API',
