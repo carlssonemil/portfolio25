@@ -14,6 +14,11 @@ import ProjectCard from '@/components/ProjectCard.vue'
 
 const projects = [
   {
+    title: 'Kvitt',
+    description: 'Split bills and track shared expenses with friends.',
+    url: 'https://kvitt.emca.app/',
+  },
+  {
     title: 'Stark',
     description: 'Workout tracker for logging sets and beating your bests.',
     url: 'https://stark.emca.app/',
@@ -22,11 +27,6 @@ const projects = [
     title: 'Benchwarm',
     description: 'Weighted spin-the-wheel lineup picker for game teams.',
     url: 'https://benchwarm.emca.app/',
-  },
-  {
-    title: 'Lyra',
-    description: 'Lyrics for your current Spotify track.',
-    url: 'https://lyra.emca.app/',
   },
   {
     title: 'JSON Viewer',
